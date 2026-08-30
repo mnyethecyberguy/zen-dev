@@ -13,6 +13,20 @@ repo_name = "mnyethecyberguy/zen-dev"
 nav = [
   { "Home" = "index.md" },
   { "Markdown in 5min" = "markdown.md" },
+  { "CLI Cheat Sheets" = [
+    { "AWS CLI" = "cli/awscli.md" },
+    { "Azure CLI" = "cli/azcli.md" },
+    { "Google Cloud CLI" = "cli/gcloudcli.md" },
+    { "Docker CLI" = "cli/dockercli.md" },
+    { "Git CLI" = "cli/gitcli.md" },
+    { "jq CLI" = "cli/jqcli.md" },
+    { "WSL CLI" = "cli/wslcli.md" },
+    { "Data Science & AI" = "cli/dspycli.md" },
+  ] },
+  { "Resources" = [
+    { "References" = "resources/references.md" },
+    { "Zero Trust" = "resources/zero-trust.md" },
+  ] },
 ]
 
 extra_css = ["stylesheets/extra.css"]
@@ -44,7 +58,7 @@ features = [
   "navigation.path",
   # "navigation.prune",
   "navigation.sections",
-  # "navigation.tabs",
+  "navigation.tabs",
   # "navigation.tabs.sticky",
   "navigation.top",
   "navigation.tracking",
