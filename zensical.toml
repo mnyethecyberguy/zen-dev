@@ -10,7 +10,7 @@ repo_name = "mnyethecyberguy/zen-dev"
 # edit_uri = "edit/main/docs/"
 
 nav = [
-  { "Get started" = "index.md" },
+  { "Home" = "index.md" },
   { "Markdown in 5min" = "markdown.md" },
 ]
 
@@ -79,10 +79,10 @@ toggle.name = "Switch to system preference"
 
 # [[project.extra.social]]
 # icon = "fontawesome/brands/github"
-# link = "https://github.com/user/repo"
+# link = "https://github.com/mnyethecyberguy"
 
 # [[project.extra.social]]
-# icon = "fontawesome/brands/mastodon"
+# icon = "fontawesome/brands/linkedin"
 # link = "https://fosstodon.org/@user"
 
 [project.markdown_extensions]
