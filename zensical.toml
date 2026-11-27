@@ -94,13 +94,21 @@ scheme = "slate"
 toggle.icon = "lucide/moon"
 toggle.name = "Switch to system preference"
 
-# [[project.extra.social]]
-# icon = "fontawesome/brands/github"
-# link = "https://github.com/mnyethecyberguy"
+[[project.extra.social]]
+icon = "fontawesome/brands/github"
+link = "https://github.com/mnyethecyberguy"
 
-# [[project.extra.social]]
-# icon = "fontawesome/brands/linkedin"
-# link = "https://fosstodon.org/@user"
+[[project.extra.social]]
+icon = "fontawesome/brands/linkedin"
+link = "https://linkedin.com/michaelnye"
+
+[[project.extra.social]]
+icon = "fontawesome/brands/x-twitter"
+link = "https://twitter.com/mnyethecyberguy"
+
+[[project.extra.social]]
+icon = "fontawesome/brands/docker"
+link = "https://hub.docker.com/u/mnyethecyberguy"
 
 [project.markdown_extensions]
 abbr = {}
