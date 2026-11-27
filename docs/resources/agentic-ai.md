@@ -18,7 +18,7 @@
 | Tool Search [OpenAI Documentation] | [Link](https://developers.openai.com/api/docs/guides/tools-tool-search) |
 
 
-## Context Management
+## :lucide-layers: Context Management
 
 | Description   | URL   |
 | :---          | :---  |
