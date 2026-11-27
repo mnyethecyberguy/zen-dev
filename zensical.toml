@@ -68,6 +68,7 @@ features = [
   # "toc.integrate",
 ]
 
+[project.plugins.blog]
 
 # [project.theme.icon]
 # logo = "lucide/smile"
