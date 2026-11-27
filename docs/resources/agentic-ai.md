@@ -1,6 +1,6 @@
 # Agentic AI
 
-## Prompt Caching
+## :lucide-database-zap: Prompt Caching
 
 :lucide-link: [Prompt Caching [Anthropic Documentation]](https://platform.claude.com/docs/en/build-with-claude/prompt-caching)
 
@@ -8,7 +8,7 @@
 
 :lucide-link: [Prompt Caching is Everything [Anthropic]](https://claude.com/blog/lessons-from-building-claude-code-prompt-caching-is-everything)
 
-## Tool Design
+## :lucide-wrench: Tool Design
 
 :lucide-link: [Writing Effective Tools for Agents [Anthropic]](https://www.anthropic.com/engineering/writing-tools-for-agents)
 
@@ -24,42 +24,42 @@
 
 :lucide-link: [Effective Context Engineering [Anthropic]](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)
 
-## Agent Memory
+## :lucide-notebook-pen: Agent Memory
 
-| Description   | URL   |
-| :---          | :---  |
-| - | [Link]() |
-| - | [Link]() |
-| - | [Link]() |
+:lucide-link: [Text](Link)
 
-## Agentic Search
+:lucide-link: [Text](Link)
 
-| Description   | URL   |
-| :---          | :---  |
-| - | [Link]() |
-| - | [Link]() |
-| - | [Link]() |
+:lucide-link: [Text](Link)
 
-## Harness Engineering
+## :lucide-search: Agentic Search
 
-| Description   | URL   |
-| :---          | :---  |
-| - | [Link]() |
-| - | [Link]() |
-| - | [Link]() |
+:lucide-link: [Text](Link)
 
-## Multi-Agent Systems
+:lucide-link: [Text](Link)
 
-| Description   | URL   |
-| :---          | :---  |
-| - | [Link]() |
-| - | [Link]() |
-| - | [Link]() |
+:lucide-link: [Text](Link)
 
-## Agent Evals
+## :lucide-shield-check: Harness Engineering
 
-| Description   | URL   |
-| :---          | :---  |
-| - | [Link]() |
-| - | [Link]() |
-| - | [Link]() |
+:lucide-link: [Text](Link)
+
+:lucide-link: [Text](Link)
+
+:lucide-link: [Text](Link)
+
+## :lucide-network: Multi-Agent Systems
+
+:lucide-link: [Text](Link)
+
+:lucide-link: [Text](Link)
+
+:lucide-link: [Text](Link)
+
+## :lucide-clipboard-check: Agent Evals
+
+:lucide-link: [Text](Link)
+
+:lucide-link: [Text](Link)
+
+:lucide-link: [Text](Link)
