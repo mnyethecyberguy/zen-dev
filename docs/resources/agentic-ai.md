@@ -20,6 +20,8 @@
 
 ## :lucide-layers: Context Management
 
+:lucide-layers: [Effective Context Engineering [Anthropic]](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)
+
 | Description   | URL   |
 | :---          | :---  |
 | Effective Context Engineering [Anthropic] | [Link](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) |
