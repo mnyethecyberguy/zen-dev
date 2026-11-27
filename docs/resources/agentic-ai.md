@@ -24,7 +24,7 @@
 
 :lucide-link: [Effective Context Engineering [Anthropic]](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)
 
-## :lucide-notebook-pen: Agent Memory
+## :lucide-memory-stick: Agent Memory
 
 :lucide-link: [Text](Link)
 

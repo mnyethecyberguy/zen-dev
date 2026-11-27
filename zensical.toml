@@ -12,7 +12,7 @@ repo_name = "mnyethecyberguy/zen-dev"
 
 nav = [
   { "Home" = "index.md" },
-  { "Markdown in 5min" = "markdown.md" },
+  { "Blog" = ["blog/index.md"] },
   { "CLI Cheat Sheets" = [
     { "AWS CLI" = "cli/awscli.md" },
     { "Azure CLI" = "cli/azcli.md" },
@@ -24,9 +24,9 @@ nav = [
     { "Data Science & AI" = "cli/dspycli.md" },
   ] },
   { "Resources" = [
-    { "References" = "resources/references.md" },
     { "Zero Trust" = "resources/zero-trust.md" },
     { "Agentic AI" = "resources/agentic-ai.md" },
+    { "References" = "resources/references.md" },
   ] },
 ]
 
