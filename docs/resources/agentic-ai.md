@@ -2,33 +2,27 @@
 
 ## Prompt Caching
 
-| Description   | URL   |
-| :---          | :---  |
-| Prompt Caching [Anthropic Documentation] | [Link](https://platform.claude.com/docs/en/build-with-claude/prompt-caching) |
-| Prompt Caching [OpenAI Documentation] | [Link](https://developers.openai.com/api/docs/guides/prompt-caching) |
-| Prompt Caching is Everything [Anthropic] | [Link](https://claude.com/blog/lessons-from-building-claude-code-prompt-caching-is-everything) |
+:lucide-link: [Prompt Caching [Anthropic Documentation]](https://platform.claude.com/docs/en/build-with-claude/prompt-caching)
 
+:lucide-link: [Prompt Caching [OpenAI Documentation]](https://developers.openai.com/api/docs/guides/prompt-caching)
+
+:lucide-link: [Prompt Caching is Everything [Anthropic]](https://claude.com/blog/lessons-from-building-claude-code-prompt-caching-is-everything)
 
 ## Tool Design
 
-| Description   | URL   |
-| :---          | :---  |
-| Writing Effective Tools for Agents [Anthropic] | [Link](https://www.anthropic.com/engineering/writing-tools-for-agents) |
-| Copilot, Smarter with Fewer Tools [GitHub] | [Link](https://github.blog/ai-and-ml/github-copilot/how-were-making-github-copilot-smarter-with-fewer-tools/) |
-| Tool Search [OpenAI Documentation] | [Link](https://developers.openai.com/api/docs/guides/tools-tool-search) |
+:lucide-link: [Writing Effective Tools for Agents [Anthropic]](https://www.anthropic.com/engineering/writing-tools-for-agents)
 
+:lucide-link: [Copilot, Smarter with Fewer Tools [GitHub]](https://github.blog/ai-and-ml/github-copilot/how-were-making-github-copilot-smarter-with-fewer-tools/)
+
+:lucide-link: [Tool Search [OpenAI Documentation]](https://developers.openai.com/api/docs/guides/tools-tool-search)
 
 ## :lucide-layers: Context Management
 
-:lucide-layers: [Effective Context Engineering [Anthropic]](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)
-:lucide-layers: [Effective Context Engineering [Anthropic]](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)
-:lucide-layers: [Effective Context Engineering [Anthropic]](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)
+:lucide-link: [Effective Context Engineering [Anthropic]](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)
 
-| Description   | URL   |
-| :---          | :---  |
-| Effective Context Engineering [Anthropic] | [Link](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) |
-| - | [Link]() |
-| - | [Link]() |
+:lucide-link: [Effective Context Engineering [Anthropic]](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)
+
+:lucide-link: [Effective Context Engineering [Anthropic]](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)
 
 ## Agent Memory
 
