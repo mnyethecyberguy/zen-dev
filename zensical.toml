@@ -26,6 +26,7 @@ nav = [
   { "Resources" = [
     { "References" = "resources/references.md" },
     { "Zero Trust" = "resources/zero-trust.md" },
+    { "Agentic AI" = "resources/agentic-ai.md" },
   ] },
 ]
 
