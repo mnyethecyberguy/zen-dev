@@ -24,13 +24,13 @@
 {% endblock %}
 
 
-{% block content %}
-  
-  {{ super() }}
-
-  {% block hero %}
-    <h1>Michael Nye</h1>
-    <p>Testing Hero Block</p>
-  {% endblock %}
-
+{% block hero %}
+  <div class="mdx-teaser">
+    <div class="md-typeset md-grid">
+      <h1>Michael Nye</h1>
+      <p>Testing Hero Block</p>
+      <a class="md-button md-button--primary" href=/projects />Learn more</a>
+      <a class="md-button md-button" href=/docs /> Get started </a>
+    </div>
+  </div>
 {% endblock %}
