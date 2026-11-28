@@ -1,5 +1,5 @@
 ---
-template: main.html
+template: zenmain.html
 hide:
   - navigation
   - toc

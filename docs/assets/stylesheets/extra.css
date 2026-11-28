@@ -5,13 +5,29 @@
     left: 0;
     position: absolute;
     top: 0;
-    width: 100%
+    width: 100%;
+    background-image: url("../images/positano.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.mdx-hero::after {
+    content: '\A';
+    position: absolute;
+    z-index: 2;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background: #000;
+    opacity: 0.6;
 }
 
 .no-webgl .mdx-hero {
     /* background-image: -webkit-image-set(url("../attractor-2798-1386.png") 1x, url("../attractor-3292-1630.png") 1.5x, url("../attractor-3996-1980.png") 2x); */
     /* background-image: image-set(url("../attractor-2798-1386.png") 1x, url("../attractor-3292-1630.png") 1.5x, url("../attractor-3996-1980.png") 2x); */
-    background-image: "assets/images/positano.jpg"
+    background-image: url("../assets/images/positano.jpg");
     background-position: 50%;
     background-repeat: no-repeat;
     background-size: cover
@@ -22,6 +38,18 @@
     position: absolute;
     width: 100%;
     z-index: 3
+}
+
+.mdx-hero::after {
+    content: '\A';
+    position: absolute;
+    z-index: -1;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    background: #000;
+    opacity: 0.6;
 }
 
 .mdx-teaser .md-grid {
