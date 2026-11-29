@@ -1,11 +1,11 @@
 
-
 .mdx-hero {
     height: 100%;
     left: 0;
     position: absolute;
     top: 0;
     width: 100%;
+    z-index: 1;
     background-image: url("../images/positano.jpg");
     background-repeat: no-repeat;
     background-size: cover;
@@ -33,23 +33,12 @@
     background-size: cover
 }
 
+
 .mdx-teaser {
     bottom: 96px;
     position: absolute;
     width: 100%;
     z-index: 3
-}
-
-.mdx-hero::after {
-    content: '\A';
-    position: absolute;
-    z-index: -1;
-    width: 100%;
-    height: 100%;
-    top: 0;
-    left: 0;
-    background: #000;
-    opacity: 0.6;
 }
 
 .mdx-teaser .md-grid {
