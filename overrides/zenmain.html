@@ -1,42 +1,52 @@
-{#-
-  This file was automatically generated - do not edit
--#}
 {% extends "base.html" %}
 
-{% block container %}
-  <div class="zen-body">
-    <div id="zen-home-container">
-      <div id="zen-home-profile">
-        <img src="../docs/assets/images/profile.jpg" id="profile">
-      </div>
-    </div>
+{% block styles %}
+  {{ super() }}
+  <link rel="stylesheet" href="../assets/stylesheets/zen-home.css">
+{% endblock %}
+
+<!-- Page content -->
+{% block container %} 
+  <div id="zen-home-container">
+    <img src="../assets/images/profile.jpg" id="zen-home-profile">
+    <h1 id="zen-home-myname">Michael Nye</h1>
+    <ul id="zen-home-socials">
+      <li>
+        <a href="https://github.com/mnyethecyberguy" target="_blank">
+          <span class="twemoji">
+            {% include ".icons/fontawesome/brands/square-github.svg" %}
+          </span>
+        </a>
+      </li>
+      <li>
+        <a href="https://www.linkedin.com/in/michaelnye" target="_blank">
+          <span class="twemoji">
+            {% include ".icons/fontawesome/brands/square-linkedin.svg" %}
+          </span>
+        </a>
+      </li>
+      <li>
+        <a href="https://twitter.com/mnyethecyberguy" target="_blank">
+          <span class="twemoji">
+            {% include ".icons/fontawesome/brands/square-x-twitter.svg" %}
+          </span>
+        </a>
+      </li>
+      <li>
+        <a href="https://hub.docker.com/u/mnyethecyberguy" target="_blank">
+          <span class="twemoji">
+            {% include ".icons/fontawesome/brands/docker.svg" %}
+          </span>
+        </a>
+      </li>
+    </ul>
   </div>
+
+  {% block footer %}{% endblock %}
+
 {% endblock %}
 
 {#-
-{% block extrahead %}
-<!--
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://mnye.io">
-  <meta property="og:title" content="Bitwyze">
-  <meta property="og:description" content=".">
-  <meta property="og:image" content="https://zensical.org/assets/social.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Bitwyze Security">
-  <meta property="og:locale" content="en_US">
-  <meta property="twitter:card" content="summary_large_image">
-  <meta property="twitter:url" content="https://mnye.io/">
-  <meta property="twitter:title" content="Bitwyze">
-  <meta property="twitter:description" content="Adaptive systems for evolving ideas – Zensical creates scalable Open Source systems for technical writing that always keep you in the flow">
-  <meta property="twitter:image" content="https://zensical.org/assets/social.png">
-  <meta property="twitter:image:alt" content="Zensical - Adaptive systems for evolving ideas">
-  <meta name="twitter:site" content="@mnyethecyberguy">
-  <meta name="twitter:creator" content="@mnyethecyberguy">
--->
-{% endblock %}
-
-
 {% block hero %}
   <div class=mdx-hero id=hero>
     <!-- <canvas data-engine="three.js r179" width="2582" height="1812" style="display: block; width: 1291px; height: 906px; touch-action: none;"></canvas> -->
@@ -50,5 +60,7 @@
       <a class="md-button md-button" href=/docs /> Get started </a>
     </div>
   </div>
+
+
 {% endblock %}
 -#}
