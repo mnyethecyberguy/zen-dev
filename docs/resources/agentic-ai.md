@@ -1,3 +1,9 @@
+---
+icon: lucide/cpu-ai
+tags:
+  - Agentic AI
+---
+
 # Agentic AI
 
 ## :lucide-database-zap: Prompt Caching

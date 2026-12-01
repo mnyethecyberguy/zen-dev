@@ -1,3 +1,9 @@
+---
+icon: lucide/shield-check
+tags:
+  - Zero Trust
+---
+
 # Zero Trust
 
 ## :lucide-pencil-ruler: Zero Trust Architecture
