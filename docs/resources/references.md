@@ -7,26 +7,6 @@
 | AWS Foundational Security Best Practices | [https://docs.aws.amazon.com/securityhub/latest/userguide/fsbp-standard.html](https://docs.aws.amazon.com/securityhub/latest/userguide/fsbp-standard.html) |
 | AWS Well-Architected Framework | [https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html](https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html) |
 
-## Azure
-
-| Description   | URL   |
-| :---          | :---  |
-| CLI Installation  | [https://learn.microsoft.com/en-us/cli/azure/install-azure-cli](https://learn.microsoft.com/en-us/cli/azure/install-azure-cli) |
-| CIS Microsoft Azure Benchmarks | [https://www.cisecurity.org/benchmark/azure/](https://www.cisecurity.org/benchmark/azure/)
-| Microsoft Cloud Security Benchmark | [https://learn.microsoft.com/en-us/security/benchmark/azure/](https://learn.microsoft.com/en-us/security/benchmark/azure/) |
-| Azure Well-Architected Framework | [https://learn.microsoft.com/en-us/azure/well-architected/](https://learn.microsoft.com/en-us/azure/well-architected/) |
-
-## GCP
-
-| Description   | URL   |
-| :---          | :---  |
-| Google Cloud Well-Architected Framework | [https://cloud.google.com/architecture/framework](https://cloud.google.com/architecture/framework) |
-| CLI Installation  | [https://cloud.google.com/sdk/docs/install](https://cloud.google.com/sdk/docs/install) |
-| CIS Google Cloud Computing Platform Benchmarks | [https://www.cisecurity.org/benchmark/google_cloud_computing_platform/](https://www.cisecurity.org/benchmark/google_cloud_computing_platform/) |
-| Google Cloud Regions and Zones | [https://cloud.google.com/compute/docs/regions-zones](https://cloud.google.com/compute/docs/regions-zones) |
-| Google Cloud Locations | [https://cloud.google.com/about/locations](https://cloud.google.com/about/locations) |
-| Google Cloud Roles | [https://cloud.google.com/iam/docs/understanding-roles/](https://cloud.google.com/iam/docs/understanding-roles/) |
-
 ## Docker
 
 | Description   | URL   |
