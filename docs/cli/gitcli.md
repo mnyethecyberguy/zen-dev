@@ -1,3 +1,9 @@
+---
+icon: fontawesome/brands/square-git
+tags:
+  - Git
+---
+
 # Git CLI Cheat Sheet
 
 ## Configuration

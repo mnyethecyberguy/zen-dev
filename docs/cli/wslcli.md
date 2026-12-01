@@ -1,3 +1,9 @@
+---
+icon: fontawesome/brands/linux
+tags:
+  - WSL
+---
+
 # Windows Subsystem for Linux (WSL) CLI Cheat Sheet
 
 ## Basic Commands

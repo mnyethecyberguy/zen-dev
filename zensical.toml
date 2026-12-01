@@ -13,6 +13,23 @@ repo_name = "mnyethecyberguy/zen-dev"
 nav = [
   { "Home" = "index.md" },
   { "Blog" = ["blog/index.md"] },
+  { "Zero Trust" = [
+    { "Zero Trust Architecture" = "zerotrust/zta.md" },
+    { "Zero Trust Network Access (ZTNA)" = "zerotrust/ztna.md" },
+    { "Zero Trust Maturity" = "zerotrust/zt-maturity.md" },
+    { "Defining Zero Trust" = "zerotrust/zt-defined.md" },
+  ] },
+  { "Data Science" = [
+    { "Data Science & AI" = "ds/ds-ai.md" },
+    { "Data Manipulation" = "ds/data-manipulation.md" },
+    { "Visualization" = "ds/visualization.md" },
+    { "Preprocessing" = "ds/preprocessing.md" },
+    { "Clustering" = "ds/clustering.md" },
+    { "Predictive Models" = "ds/predictive-models.md" },
+    { "SVM" = "ds/svm.md" },
+    { "NN" = "ds/nn.md" },
+    { "Ensemble Learning" = "ds/ensemble.md" },
+  ] },
   { "CLI Cheat Sheets" = [
     { "AWS CLI" = "cli/awscli.md" },
     { "Azure CLI" = "cli/azcli.md" },

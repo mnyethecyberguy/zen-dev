@@ -1,3 +1,10 @@
+---
+icon: lucide/braces
+tags:
+  - jq
+  - JSON
+---
+
 # jq CLI Cheat Sheet
 
 ## Installation

@@ -1,3 +1,9 @@
+---
+icon: lucide/flask-conical
+tags:
+  - Data Science
+---
+
 # Data Science with Python
 
 ## Data Manipulation

@@ -1,3 +1,10 @@
+---
+icon: fontawesome/brands/aws
+tags:
+  - AWS
+  - Cloud Security
+---
+
 # AWS CLIv2 Cheat Sheet
 
 ## Authentication
