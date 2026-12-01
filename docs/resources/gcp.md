@@ -1,5 +1,5 @@
 ---
-icon: fontawesome/brands/google
+icon: zen/google-cloud
 tags:
   - Google Cloud
   - Cloud Security

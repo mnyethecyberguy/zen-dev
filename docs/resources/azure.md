@@ -1,5 +1,5 @@
 ---
-icon: fontawesome/brands/microsoft
+icon: zen/microsoft-azure-white
 tags:
   - Azure
   - Cloud Security
