@@ -1,12 +1,3 @@
-## AWS
-
-| Description   | URL   |
-| :---          | :---  |
-| CLI Installation  | [https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html) |
-| CIS Amazon Web Services Benchmarks | [https://www.cisecurity.org/benchmark/amazon_web_services/](https://www.cisecurity.org/benchmark/amazon_web_services/) |
-| AWS Foundational Security Best Practices | [https://docs.aws.amazon.com/securityhub/latest/userguide/fsbp-standard.html](https://docs.aws.amazon.com/securityhub/latest/userguide/fsbp-standard.html) |
-| AWS Well-Architected Framework | [https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html](https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html) |
-
 ## Docker
 
 | Description   | URL   |
