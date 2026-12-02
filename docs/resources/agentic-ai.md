@@ -54,6 +54,14 @@ tags:
 
 :lucide-link: [Text](Link)
 
+## :lucide-list: Agent Skills
+
+:lucide-link: [Agent Skills Overview](https://agentskills.io/home)
+
+:lucide-link: [Agent Skills Specification](https://agentskills.io/specification)
+
+:lucide-link: [Text](Link)
+
 ## :lucide-network: Multi-Agent Systems
 
 :lucide-link: [Text](Link)

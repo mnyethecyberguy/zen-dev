@@ -123,4 +123,3 @@ wsl --help
 ## Additional References
 
 [^1]: https://learn.microsoft.com/en-us/windows/wsl/
-[^2]: placeholder

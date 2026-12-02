@@ -1,3 +1,10 @@
+---
+icon: zen/prowler-logo-p
+tags:
+  - Prowler
+  - Cloud Security
+---
+
 # Prowler CLI Cheat Sheet
 
 ## General Commands
