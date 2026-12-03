@@ -1,5 +1,5 @@
 ---
-icon: fontawesome/brands/square-git
+icon: fontawesome/brands/git-alt
 tags:
   - Git
 ---
@@ -7,6 +7,7 @@ tags:
 # Git CLI Cheat Sheet
 
 ## Configuration
+
 Configure user name and email
 ``` 
 git config --global user.name "Your Name"
@@ -24,6 +25,7 @@ git config --global --list
 ```
 
 ## Repository Creation & Cloning
+
 Initialize a new git repository
 ```
 git init
@@ -35,6 +37,7 @@ git clone <url>
 ```
 
 ## Basic Workflow
+
 Add changes to the staging area
 ```
 git add <file>
@@ -67,6 +70,7 @@ git rm <file>
 ```
 
 ## Remote Repositories
+
 List all remote repositories and their URLs
 ```
 git remote -v
@@ -98,6 +102,7 @@ git reset --hard origin/<branch>
 ```
 
 ## Branching & Merging
+
 List all branches in the repository
 ```
 git branch
@@ -134,6 +139,7 @@ git rebase -i HEAD~3
 ```
 
 ## Undoing Changes
+
 Discard changes in the working directory
 ```
 git checkout -- <files>
@@ -170,6 +176,7 @@ git restore --staged <file>
 ```
 
 ## Tagging
+
 Create a lightweight tag
 ```
 git tag <tag>
@@ -186,6 +193,7 @@ git push <name> --tags
 ```
 
 ## Stashing Changes
+
 Stash changes in the working directory
 ```
 git stash
@@ -212,6 +220,7 @@ git stash pop
 ```
 
 ## Cherry-Picking
+
 Apply changes from a specific commit
 ```
 git cherry-pick <commit>
@@ -223,6 +232,7 @@ git cherry-pick -x <commit>
 ```
 
 ## History & Logs
+
 View the commit history
 ```
 git log
@@ -239,6 +249,7 @@ git reflog
 ```
 
 ## Miscellaneous
+
 Show the git version
 ```
 git --version
@@ -255,6 +266,7 @@ git add . && git commit --amend --no-edit
 ```
 
 ## Ignoring Files
+
 Create or edit the .gitignore file
 ```
 echo -e "*.log\nnode_modules/" > .gitignore
